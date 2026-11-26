@@ -1,0 +1,60 @@
+<html>
+  <head>
+    <title>Ishan - Live Joke App</title>
+    <style>
+      body {
+        background-color: #fff3e0;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        text-align: center;
+      }
+      .joke-box {
+        background-color: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 10px gray;
+        margin-top: 30px;
+      }
+      h2 {
+        color: #e65100;
+      }
+      #jokeText {
+        font-size: 18px;
+        color: #333;
+        margin: 20px 0;
+        min-height: 60px;
+      }
+      button {
+        background-color: #ef6c00;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="joke-box">
+      <h2>Live API Joke Generator</h2>
+      <p id="jokeText">Navo joke lavva mate niche nu button dabavo!</p>
+      <button onclick="navoJokeLavo()">Navo Joke Lavo</button>
+    </div>
+
+    <script>
+      async function navoJokeLavo() {
+        var textElement = document.getElementById("jokeText");
+        textElement.innerText = "Internet par thi joke aave che, rah juvo...";
+
+        // Internet par thi live API data lavvo
+        var jawab = await fetch("https://appspot.com");
+        var data = await jawab.json();
+
+        // Screen par joke batavvo
+        textElement.innerHTML = "<b>" + data.setup + "</b><br><br>" + data.punchline;
+      }
+    </script>
+
+  </body>
+</html>

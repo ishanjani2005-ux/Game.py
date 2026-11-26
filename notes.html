@@ -1,0 +1,70 @@
+<html>
+  <head>
+    <title>Ishan - Permanent Notes</title>
+    <style>
+      body {
+        background-color: #f3e5f5;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .note-box {
+        background-color: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0px 4px 10px gray;
+      }
+      h2 { color: #4a148c; text-align: center; }
+      textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ce93d8;
+        border-radius: 8px;
+        font-size: 16px;
+        margin-bottom: 12px;
+      }
+      button {
+        width: 100%;
+        padding: 12px;
+        background-color: #6a1b9a;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+      #savedText {
+        margin-top: 20px;
+        padding: 12px;
+        background-color: #f3e5f5;
+        border-radius: 8px;
+        color: #4a148c;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="note-box">
+      <h2>Mari Kayami Notebook</h2>
+      <textarea id="noteInput" rows="4" placeholder="Ahiya kai pan lakho..."></textarea>
+      <button onclick="noteSaveKaro()">Note Save Karo</button>
+
+      <div id="savedText"><b>Sachaveli Note:</b> Haju kai save nathi karyu.</div>
+    </div>
+
+    <script>
+      // Page khule etle tarat tijori mathi juni note kadhi ne batavvi
+      var juniNote = localStorage.getItem("ishanNote");
+      if (juniNote) {
+        document.getElementById("savedText").innerHTML = "<b>Sachaveli Note:</b> " + juniNote;
+      }
+
+      function noteSaveKaro() {
+        var lakhan = document.getElementById("noteInput").value;
+        // Tijori (localStorage) ma kayami save karvu
+        localStorage.setItem("ishanNote", lakhan);
+        document.getElementById("savedText").innerHTML = "<b>Sachaveli Note:</b> " + lakhan;
+        alert("Note kayami save thai gai bhai!");
+      }
+    </script>
+
+  </body>
+</html>

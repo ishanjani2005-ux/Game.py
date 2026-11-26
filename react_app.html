@@ -1,0 +1,58 @@
+<html>
+  <head>
+    <title>Ishan - First React App</title>
+    <script src="https://unpkg.com"></script>
+    <script src="https://unpkg.com"></script>
+    <style>
+      body {
+        background-color: #20232a;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 25px;
+      }
+      .react-card {
+        background-color: #282c34;
+        border: 2px solid #61dafb;
+        border-radius: 15px;
+        padding: 25px;
+        margin-top: 20px;
+      }
+      h2 { color: #61dafb; }
+      button {
+        background-color: #61dafb;
+        color: #20232a;
+        border: none;
+        padding: 12px 20px;
+        margin: 8px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div id="root"></div>
+
+    <script>
+      const e = React.createElement;
+
+      function IshanReactApp() {
+        const [likes, setLikes] = React.useState(0);
+
+        return e("div", { className: "react-card" },
+          e("h2", null, "Mari Paheli React.js App"),
+          e("p", null, "Developer: Ishan Jani (Vadodar - Dhoraji)"),
+          e("h3", null, "Total Likes: " + likes),
+          e("button", { onClick: () => setLikes(likes + 1) }, "Like Vadhado (+1)"),
+          e("button", { onClick: () => setLikes(0) }, "Reset")
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render(e(IshanReactApp));
+    </script>
+
+  </body>
+</html>

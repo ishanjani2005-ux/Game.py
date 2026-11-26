@@ -1,0 +1,105 @@
+<html>
+  <head>
+    <title>Ishan Jani - Bio Data</title>
+    <style>
+      body {
+        background-color: #e0f7fa;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .card {
+        background-color: white;
+        color: black;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 10px gray;
+        text-align: center;
+      }
+      /* Photo ne gol (circle) banavva mate */
+      .profile-pic {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 3px solid #006064;
+        object-fit: cover;
+      }
+      h1 {
+        color: #006064;
+      }
+      h3, p, ul {
+        text-align: left;
+      }
+      h3 {
+        color: #00838f;
+      }
+      .whatsapp-btn {
+        background-color: #25D366;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-size: 16px;
+        width: 100%;
+        margin-top: 10px;
+      }
+      .dark-btn {
+        background-color: #333333;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 14px;
+        width: 100%;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="card" id="myCard">
+      <!-- Ahiya taro photo aavse -->
+      <img src="ishan.jpg" alt="Ishan no Photo" class="profile-pic">
+
+      <h1>Namaste! Hu Ishan Jani</h1>
+      <hr>
+
+      <p>
+        <b>Gam:</b> Vadodar (Dhoraji) <br>
+        <b>Abhyas:</b> B.A. Sem 1 <br>
+        <b>Lakshya:</b> Ahmedabad ke Surat ma IT Job melavvi
+      </p>
+
+      <hr>
+
+      <h3>Mari Skills:</h3>
+      <ul>
+        <li>HTML Coding</li>
+        <li>Python Basics</li>
+        <li>Nava Technology Sikhvi</li>
+      </ul>
+
+      <a href="https://wa.me!">
+        <button class="whatsapp-btn">Mane Message Karo</button>
+      </a>
+
+      <!-- JavaScript no jadui button -->
+      <button class="dark-btn" onclick="darkModeKaro()">Dark Mode Badlo</button>
+    </div>
+
+    <!-- JavaScript no code -->
+    <script>
+      function darkModeKaro() {
+        var card = document.getElementById("myCard");
+        if (card.style.backgroundColor === "black") {
+          card.style.backgroundColor = "white";
+          card.style.color = "black";
+        } else {
+          card.style.backgroundColor = "black";
+          card.style.color = "white";
+        }
+      }
+    </script>
+
+  </body>
+</html>
+

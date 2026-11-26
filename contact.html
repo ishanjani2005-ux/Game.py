@@ -1,0 +1,61 @@
+<html>
+  <head>
+    <title>Ishan - Contact Form</title>
+    <style>
+      body {
+        background-color: #f0f4f8;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      .form-box {
+        background-color: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0px 4px 10px gray;
+      }
+      h2 {
+        color: #1a237e;
+        text-align: center;
+      }
+      input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+      }
+      button {
+        background-color: #1a237e;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 6px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="form-box">
+      <h2>Mane Sampark Karo</h2>
+      <form onsubmit="alert('Abhar bhai! Taro message mali gayo che.')">
+        
+        <label><b>Taru Naam:</b></label>
+        <input type="text" placeholder="Ahiya taru naam lakho" required>
+
+        <label><b>Mobile Number:</b></label>
+        <input type="number" placeholder="Taro mobile number lakho" required>
+
+        <label><b>Taro Message:</b></label>
+        <textarea rows="4" placeholder="Ahiya taro sandesho lakho..."></textarea>
+
+        <button type="submit">Message Moklo</button>
+
+      </form>
+    </div>
+
+  </body>
+</html>

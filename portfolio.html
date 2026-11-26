@@ -1,0 +1,203 @@
+<html>
+  <head>
+    <title>Ishan Jani - Portfolio</title>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f7f6;
+      }
+      .navbar {
+        background-color: #004d40;
+        padding: 15px;
+        display: flex;
+        justify-content: space-around;
+        position: sticky;
+        top: 0;
+      }
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .hero {
+        background-color: #00796b;
+        color: white;
+        text-align: center;
+        padding: 35px 15px;
+      }
+      .section-title {
+        text-align: center;
+        color: #004d40;
+        margin-top: 25px;
+      }
+      .container {
+        display: flex;
+        gap: 10px;
+        padding: 15px;
+      }
+      .box {
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 6px gray;
+        flex: 1;
+        text-align: center;
+      }
+      .form-box {
+        background-color: white;
+        margin: 15px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 6px gray;
+      }
+      input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+      button {
+        background-color: #004d40;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 6px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- 1. Chonti ne rahe evi Menu Patti (Sticky Navbar) -->
+    <div class="navbar">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- 2. Main Banner -->
+    <div class="hero" id="home">
+      <h1>Ishan Jani</h1>
+      <p>Future Web & Python Developer | Vadodar (Dhoraji)</p>
+      <p><b>Goal:</b> IT Job in Ahmedabad / Surat</p>
+    </div>
+
+    <!-- 3. Skills Section -->
+    <h2 class="section-title" id="skills">Mari Avadat (Skills)</h2>
+    <div class="container">
+      <div class="box"><h3>HTML</h3><p>Web Structure</p></div>
+      <div class="box"><h3>CSS</h3><p>Web Design</p></div>
+      <div class="box"><h3>Python</h3><p>Logic & Code</p></div>
+    </div>
+
+    <!-- 4. Projects Section -->
+    <h2 class="section-title" id="projects">Mara Projects</h2>
+    <div class="container">
+      <div class="box">
+        <h3>1. Bio-Data Website</h3>
+        <p>HTML, CSS ane WhatsApp link sathe banavel personal card.</p>
+      </div>
+      <div class="box">
+        <h3>2. Contact Form</h3>
+        <p>JavaScript alert sathe user ni mahiti letu form.</p>
+      </div>
+    </div>
+
+    <!-- 5. Contact Section -->
+    <h2 class="section-title" id="contact">Mane Sampark Karo</h2>
+    <div class="form-box">
+      <form onsubmit="alert('Abhar bhai! Ishan ne taro message mali gayo che.')">
+        <input type="text" placeholder="Taru Naam" required>
+        <input type="number" placeholder="Mobile Number" required>
+        <textarea rows="3" placeholder="Taro Message..."></textarea>
+        <button type="submit">Message Moklo</button>
+      </form>
+    </div>
+
+  </body>
+</html>
+<html>
+  <head>
+    <title>Ishan Jani - Portfolio</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f7f6;
+      }
+      /* Upar ni Menu Patti (Navbar) */
+      .navbar {
+        background-color: #004d40;
+        padding: 15px;
+        display: flex;
+        justify-content: space-around;
+      }
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      /* Hero Section (Main Banner) */
+      .hero {
+        background-color: #00796b;
+        color: white;
+        text-align: center;
+        padding: 30px 15px;
+      }
+      /* Flexbox thi aaju-baju ma Cards */
+      .skills-container {
+        display: flex;
+        gap: 10px;
+        padding: 15px;
+      }
+      .skill-box {
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 6px gray;
+        flex: 1;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- 1. Menu Patti -->
+    <div class="navbar">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- 2. Main Banner -->
+    <div class="hero" id="home">
+      <h1>Ishan Jani</h1>
+      <p>Future Web & Python Developer | Vadodar (Dhoraji)</p>
+    </div>
+
+    <!-- 3. Aaju-Baju ma Skills Cards -->
+    <h2 style="text-align: center;" id="skills">Mari Avadat (Skills)</h2>
+    <div class="skills-container">
+      <div class="skill-box">
+        <h3>HTML</h3>
+        <p>Web Structure</p>
+      </div>
+      <div class="skill-box">
+        <h3>CSS</h3>
+        <p>Web Design</p>
+      </div>
+      <div class="skill-box">
+        <h3>Python</h3>
+        <p>Logic & Code</p>
+      </div>
+    </div>
+
+  </body>
+</html>
